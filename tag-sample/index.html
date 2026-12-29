@@ -1,0 +1,99 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; font-src data:; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Sample · My blog</title><meta name="description" content="Posts tagged Sample"><meta property="og:description" content="Posts tagged Sample"><meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://sqin2008.github.io/studio-blog-test/tag-sample/"><meta property="og:title" content="Sample"><meta property="og:site_name" content="My blog"><meta property="og:url" content="https://sqin2008.github.io/studio-blog-test/tag-sample/"><meta property="og:type" content="website"><link rel="alternate" type="application/rss+xml" title="My blog" href="../feed.xml"><meta name="color-scheme" content="light dark"><meta name="referrer" content="no-referrer"><meta name="generator" content="PriorStates Studio"><style>html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%;height:auto}</style><style>:root {
+  color-scheme: light dark;
+  --bg: #fff; --ink: #17191c; --soft: #5a626b; --line: #dde1e5; --tint: #f3f5f7; --accent: var(--accent-l);
+  --c-key: #8a2f9e; --c-str: #1c6b3a; --c-num: #9a4a00; --c-com: #66707a; --c-fn: #1f4fb8;
+  --measure: 44rem;
+  --ui: system-ui, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #121416; --ink: #e6e8ea; --soft: #a0a8b0; --line: #2c3136; --tint: #1c2024; --accent: var(--accent-d);
+    --c-key: #d9a0ea; --c-str: #93d3a2; --c-num: #f0b27a; --c-com: #929ba4; --c-fn: #9dbcff; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 1.125rem/1.65 var(--text); }
+a { color: var(--accent); text-underline-offset: .18em; text-decoration-thickness: 1px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+
+.frame { padding: clamp(1.25rem, 4vw, 3.5rem); padding-top: clamp(1.25rem, 2.5vw, 2.25rem); }
+.top { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem 2.5rem; font-family: var(--ui); font-size: 1rem; line-height: 1.5;
+  border-top: 4px solid var(--accent); padding-top: .9rem; margin-bottom: clamp(2rem, 4vw, 3.5rem); }
+.name { color: var(--ink); text-decoration: none; font-weight: 700; font-size: 1.5rem; line-height: 1.25; overflow-wrap: anywhere; min-width: 0; }
+.line { margin: 0; color: var(--soft); min-width: 0; }
+.top nav { display: flex; flex-wrap: wrap; gap: .3rem 1.5rem; margin-left: auto; }
+.top nav a { color: var(--ink); text-decoration: none; }
+.top nav a:hover, .top nav a[aria-current] { color: var(--accent); text-decoration: underline; }
+
+main { min-width: 0; padding-bottom: 4rem; }
+h1, h2, h3, h4 { line-height: 1.2; text-wrap: balance; overflow-wrap: anywhere; }
+h1 { font-size: clamp(2rem, 4.4vw, 3.25rem); line-height: 1.1; letter-spacing: -.015em; margin-block: 0 1rem; }
+.meta { display: flex; flex-wrap: wrap; gap: .2rem 1rem; font: .875rem/1.6 var(--ui); color: var(--soft); }
+.tag { color: var(--soft); text-decoration: none; }
+.tag::before { content: "#"; }
+.tag:hover { color: var(--accent); }
+.none, .count { color: var(--soft); margin: 0 0 2rem; }
+
+.posts { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 26rem), 1fr)); gap: 2.4rem 3.5rem; }
+.posts h2 { font-size: 1.4rem; margin: 0 0 .3rem; }
+.posts h2 a { color: var(--ink); text-decoration: none; }
+.posts h2 a:hover { color: var(--accent); text-decoration: underline; }
+.posts p { margin: 0 0 .4rem; color: var(--soft); max-width: var(--measure); }
+.year + .year { margin-top: 3rem; }
+.year h3 { font: 600 .9375rem/1 var(--ui); color: var(--soft); margin: 0 0 1.5rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+
+blockquote { margin-inline: 0; }
+article, .near { max-width: 64rem; margin-inline: auto; }
+article > h1, article > .meta, .prose > * { max-width: var(--measure); margin-inline: auto; }
+.prose { margin-top: 2.4rem; overflow-wrap: break-word; }
+.prose > :first-child { margin-top: 0; }
+.prose p, .prose ul, .prose ol, .prose dl { margin-block: 0 1.2em; }
+.prose h1, .prose h2 { font-size: 1.65rem; margin-block: 2em .6em; letter-spacing: 0; }
+.prose h3 { font-size: 1.3rem; margin-block: 1.7em .5em; }
+.prose h4 { font-size: 1.1rem; margin-block: 1.5em .4em; }
+.prose li { margin: .3em 0; }
+.prose li > ul, .prose li > ol { margin: .3em 0; }
+.prose img, .prose video, .prose iframe { max-width: 100%; height: auto; border: 0; }
+.prose iframe { width: 100%; aspect-ratio: 16 / 9; }
+.prose blockquote { margin-block: 1.6em; padding-left: 1.2em; border-left: 1px solid var(--soft); color: var(--soft); }
+.prose hr { border: 0; border-top: 1px solid var(--line); margin-block: 2.6em; }
+code, pre { font-family: ui-monospace, "Cascadia Code", "SF Mono", Menlo, Consolas, monospace; }
+.prose code { font-size: .84em; background: var(--tint); padding: .12em .32em; border-radius: 3px; overflow-wrap: anywhere; }
+.prose pre { background: var(--tint); padding: 1rem 1.15rem; overflow-x: auto; border-radius: 4px; font-size: .84rem; line-height: 1.6; margin-block: 1.6em; }
+.prose pre code { background: none; padding: 0; font-size: inherit; overflow-wrap: normal; }
+.prose table { border-collapse: collapse; display: block; overflow-x: auto; font: .9375rem/1.5 var(--ui); margin-block: 1.6em; font-variant-numeric: tabular-nums; }
+.prose th, .prose td { padding: .45rem 1.1rem .45rem 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.prose th { border-bottom-color: var(--soft); }
+
+.prose > pre, .prose > table { width: fit-content; min-width: min(100%, var(--measure)); max-width: 100%; }
+.prose math { font-size: 1.08em; }
+.prose .mathblock { overflow-x: auto; overflow-y: hidden; margin-block: 1.5em; padding: .2em 0; }
+.prose .badmath { color: var(--c-num); }
+.footnote { font-size: .9rem; color: var(--soft); }
+
+.near { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; max-width: var(--measure); margin-top: 3.5rem; padding-top: 1.2rem; border-top: 1px solid var(--line); line-height: 1.35; }
+.near a { text-decoration: none; }
+.near a:hover { text-decoration: underline; }
+.near span { display: block; font: .8125rem/1.6 var(--ui); color: var(--soft); }
+.near .r { text-align: right; grid-column: 2; }
+
+.code .k, .code .kn, .code .kd, .code .kr, .code .kc, .code .kt, .code .kp, .code .ow, .code .nt { color: var(--c-key); }
+.code .s, .code .s1, .code .s2, .code .sd, .code .se, .code .sa, .code .sb, .code .sr, .code .si, .code .cpf { color: var(--c-str); }
+.code .m, .code .mi, .code .mf, .code .mh, .code .mo, .code .il { color: var(--c-num); }
+.code .c, .code .c1, .code .cm, .code .cp, .code .ch, .code .cs { color: var(--c-com); }
+.code .nf, .code .nc, .code .nb, .code .fm, .code .na { color: var(--c-fn); }
+
+@media (max-width: 40rem) {
+  .top { flex-direction: column; }
+  .top nav { margin-left: 0; }
+}
+@media (min-width: 100rem) {
+  :root { --measure: 50rem; }
+  body { font-size: 1.25rem; }
+}
+
+
+h1:lang(zh) { letter-spacing: 0; }
+.prose:lang(zh) { line-height: 1.8; }
+
+:root{--accent-l:#0b6b4d;--accent-d:#63cfa6;--text:Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif}</style><style>:root:root:root:root{display:block!important;position:relative!important;box-sizing:border-box!important;height:auto!important;max-height:none!important;min-height:100vh!important;margin:0!important;padding:0 0 29px!important}:root:root:root:root>body{position:static!important;height:auto!important;max-height:none!important;transform:none!important;filter:none!important;perspective:none!important;contain:none!important;will-change:auto!important;backdrop-filter:none!important;container-type:normal!important}</style></head><body><div class="frame"><header class="top"><a class="name" href="../">My blog</a><nav><a href="../">Posts</a><a href="../feed.xml">RSS</a></nav></header><main><h1>Sample</h1><p class="count">1 post with this tag</p><ul class="posts"><li><h2><a href="../a-sample-post/">A sample post</a></h2><p>This page is a test of publishing a blog from PriorStates Studio to GitHub Pages.</p><div class="meta"><time datetime="2026-12-29">December 29, 2026</time><span class="mins">1 min read</span><a class="tag" href="../tag-sample/">Sample</a></div></li></ul></main></div><footer class="ps-hp-foot" style="display:block;position:absolute;left:0;right:0;bottom:0;box-sizing:border-box;margin:0;padding:0 12px;text-align:center;font:12px/20px system-ui,-apple-system,'Segoe UI',Arial,sans-serif;color:#6b6b76;color:light-dark(#6b6b76,#9a9aa6);background:#fff;background:light-dark(#fff,#121416);border:0;border-top:1px solid #e9e9ee;border-top-color:light-dark(#e9e9ee,#26292d)"><a href="https://priorstates.com/" rel="nofollow noopener" target="_blank" style="color:inherit;text-decoration:none;font:inherit;display:inline-block;padding:4px;margin:0">Made with PriorStates Studio</a></footer></body></html>
